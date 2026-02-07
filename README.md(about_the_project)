@@ -1,0 +1,38 @@
+Electricity Usage Analysis – MySQL Project
+
+• Overview
+This project is a MySQL database designed to analyze household electricity consumption. It includes table design, relationships, SQL queries, stored procedures, and triggers to automate calculations and generate insights.
+
+• Database Structure
+Parent Table:
+
+* household_info – Household details (city, region, occupants, floor area)
+
+Fact Table:
+
+* billing_info – Monthly electricity usage, cost, and billing data
+
+Related Tables:
+
+* appliance_usage – Appliance-wise electricity consumption
+* environmental_data – Temperature and environmental factors
+* calculated_metrics – Derived metrics (usage per occupant, per sqft)
+
+• Features
+
+* Primary Key & Foreign Key relationships
+* ER diagram design
+* Aggregation queries and ranking
+* Stored procedures
+* Triggers to auto-calculate cost and usage metrics
+
+• Technologies Used
+
+* MySQL
+* SQL (DDL, DML, Joins, Subqueries)
+* Stored Procedures
+* Triggers
+* ER Modeling (MySQL Workbench)
+
+• Purpose
+To practice real-world database design, relational modeling, and SQL-based data analysis.
